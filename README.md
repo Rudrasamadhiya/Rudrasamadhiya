@@ -81,10 +81,10 @@ AI coding agents can write your app, but they can't *see* it. So I built the bri
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-flowlink-light.svg?v=2"/>
   <img alt="FlowLink" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-flowlink-light.svg?v=2" width="49%"/>
 </picture></a>
-<a href="https://github.com/Rudrasamadhiya/POSSystem"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-pos-dark.svg?v=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-pos-light.svg?v=2"/>
-  <img alt="Multi-Mall POS" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-pos-light.svg?v=2" width="49%"/>
+<a href="https://github.com/Rudrasamadhiya/aisle-pos"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-pos-dark.svg?v=3"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-pos-light.svg?v=3"/>
+  <img alt="Aisle POS" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-pos-light.svg?v=3" width="49%"/>
 </picture></a>
 </p>
 
