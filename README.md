@@ -9,7 +9,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/stats-dark.svg?v=3"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/stats-light.svg?v=3"/>
-  <img alt="Founder of PrepSharp.in · 10+ merged PRs (GSSoC '26) · #2 RootRush CTF · Hackathons · Full-stack" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/stats-light.svg?v=3" width="100%"/>
+  <img alt="Founder of PrepSharp.in · 35+ merged PRs (GSSoC '26) · #2 RootRush CTF · Hackathons · Full-stack" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/stats-light.svg?v=3" width="100%"/>
 </picture>
 
 <a href="https://rudrasamadhiya.github.io/profile/"><img src="https://img.shields.io/badge/3D_portfolio-24292F?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D Portfolio"/></a>
@@ -96,13 +96,13 @@ AI coding agents can write your app, but they can't *see* it. So I built the bri
   <img alt="04 / open source" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/h04-light.svg?v=3" width="100%"/>
 </picture>
 
-**GSSoC '26 Power Contributor** — 10+ merged PRs across community projects. A few I'm proud of:
+**GSSoC '26 Power Contributor** — 35+ merged PRs across community projects. A few I'm proud of:
 
 | Project | What I did |
 |:--|:--|
-| [**Cara**](https://github.com/janavipandole/Cara/pulls?q=is%3Apr+author%3ARudrasamadhiya) · e-commerce | Merged security & bug fixes — XSS sanitisation, password hashing, price-sort logic |
+| [**Cara**](https://github.com/janavipandole/Cara/pulls?q=is%3Apr+author%3ARudrasamadhiya) · e-commerce | 25 merged PRs: security and bug fixes — stored-XSS escaping, password hashing, cart and price-sort logic |
 | [**DailyForge**](https://github.com/aryandas2911/DailyForge/pull/1005) · MERN productivity app | Merged bug-fix PR [#1005](https://github.com/aryandas2911/DailyForge/pull/1005) |
-| [**FindMyGSoC**](https://github.com/S3DFX-CYBER/FindMyGSoC/pulls?q=is%3Apr+author%3ARudrasamadhiya) · GSoC org finder | Null-guard and filter-state bug fixes |
+| [**devtrack**](https://github.com/Priyanshu-byte-coder/devtrack/pulls?q=is%3Apr+author%3ARudrasamadhiya+is%3Amerged) · developer dashboard (Next.js + Supabase) | 6 merged PRs: new notifications DELETE endpoint, Supabase user-id bug in the dashboard-layout API, rate-limit status handling, goal auto-sync fix |
 | [**hybrid-recommender**](https://github.com/leonagoel/hybrid-recommender/pulls?q=is%3Apr+author%3ARudrasamadhiya) · ML recommender | Performance optimisations and API fixes |
 
 <sub>→ [all my merged PRs](https://github.com/search?q=author%3ARudrasamadhiya+is%3Apr+is%3Amerged&type=pullrequests)</sub>
