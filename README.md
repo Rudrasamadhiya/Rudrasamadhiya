@@ -65,14 +65,14 @@ AI coding agents can write your app, but they can't *see* it. So I built the bri
 
 <p align="center">
 <a href="https://prepsharp.in"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-prepsharp-dark.svg?v=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-prepsharp-light.svg?v=2"/>
-  <img alt="PrepSharp.in" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-prepsharp-light.svg?v=2" width="49%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-prepsharp-dark.svg?v=3"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-prepsharp-light.svg?v=3"/>
+  <img alt="PrepSharp.in" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-prepsharp-light.svg?v=3" width="49%"/>
 </picture></a>
 <a href="https://github.com/Rudrasamadhiya/instant-kirana"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-kirana-dark.svg?v=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-kirana-light.svg?v=2"/>
-  <img alt="Instant Kirana" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-kirana-light.svg?v=2" width="49%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-kirana-dark.svg?v=3"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-kirana-light.svg?v=3"/>
+  <img alt="Instant Kirana" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/card-kirana-light.svg?v=3" width="49%"/>
 </picture></a>
 </p>
 <p align="center">
