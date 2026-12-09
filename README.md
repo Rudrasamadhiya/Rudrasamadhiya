@@ -55,6 +55,10 @@ AI coding agents can write your app, but they can't *see* it. So I built the bri
 
 <sub>→ [expo agent kit docs](https://rudrasamadhiya.github.io/expo-agent-kit/)</sub>
 
+**One more npm tool, a different problem** — [**onepeek**](https://github.com/Rudrasamadhiya/onepeek) turns any React Native or Expo app into **one HTML file** you can text to anyone: your real screens, your real animations and your real data, tappable in any browser on a phone or a laptop — no APK, no TestFlight, no Expo Go, no install. Just `npx onepeek`.
+
+<a href="https://www.npmjs.com/package/onepeek"><img src="https://img.shields.io/npm/v/onepeek?style=flat-square&color=1F6FEB&label=npm" alt="npm version"/></a> <img src="https://img.shields.io/npm/dm/onepeek?style=flat-square&color=1F6FEB&label=downloads" alt="monthly downloads"/> · [live demo](https://rudrasamadhiya.github.io/onepeek/demo/instant-kirana-map.html) · [site](https://rudrasamadhiya.github.io/onepeek/) · [1-min video](https://rudrasamadhiya.github.io/onepeek/video/)
+
 <br/>
 
 <picture>
