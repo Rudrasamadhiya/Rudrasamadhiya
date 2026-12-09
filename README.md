@@ -45,19 +45,16 @@ I'm Rudra — a **CSE (Data Science) undergrad at IIIT Bhopal** who would rather
   <img alt="02 / agent toolkit" src="https://raw.githubusercontent.com/Rudrasamadhiya/Rudrasamadhiya/main/assets/h02-light.svg?v=3" width="100%"/>
 </picture>
 
-AI coding agents can write your app, but they can't *see* it. So I built the bridges — three open-source packages that give agents eyes and hands on a **real phone**.
+AI coding agents can write your app, but they can't *see* it — and once it's built, sharing it is its own pain. So I ship open-source npm tools for both: three bridges that give agents eyes and hands on a **real phone**, and one that turns the finished app into a single file anyone can tap through.
 
 | Package | What it does | |
 |:--|:--|:--|
 | [**android-agent-bridge**](https://github.com/Rudrasamadhiya/android-agent-bridge) · Kotlin + TS | Hand your agent a whole Android phone: screenshots with numbered elements, on-device OCR, taps, typing, device controls and AirDrop-style file transfer. 27 MCP tools, one `npx`, one QR scan. · [docs](https://rudrasamadhiya.github.io/android-agent-bridge/) | <a href="https://www.npmjs.com/package/android-agent-bridge"><img src="https://img.shields.io/npm/v/android-agent-bridge?style=flat-square&color=1F6FEB&label=npm" alt="npm version"/></a> <img src="https://img.shields.io/npm/dm/android-agent-bridge?style=flat-square&color=1F6FEB&label=downloads" alt="monthly downloads"/> |
 | [**expo-mcp-bridge**](https://github.com/Rudrasamadhiya/expo-mcp-bridge) · MCP server | Eyes and hands inside your Expo app on iPhone or Android: snapshot, tap, type, scroll through real handlers, then read the console errors and failed requests each action caused. | <a href="https://www.npmjs.com/package/expo-mcp-bridge"><img src="https://img.shields.io/npm/v/expo-mcp-bridge?style=flat-square&color=1F6FEB&label=npm" alt="npm version"/></a> <img src="https://img.shields.io/npm/dm/expo-mcp-bridge?style=flat-square&color=1F6FEB&label=downloads" alt="monthly downloads"/> |
 | [**expo-launch-video**](https://github.com/Rudrasamadhiya/expo-launch-video) · agent-directed video | Ask for a launch video: the agent films your live app, picks the best takes, writes captions and cuts it with motion graphics. Export a 1080p MP4 from a promptable studio. | <a href="https://www.npmjs.com/package/expo-launch-video"><img src="https://img.shields.io/npm/v/expo-launch-video?style=flat-square&color=1F6FEB&label=npm" alt="npm version"/></a> <img src="https://img.shields.io/npm/dm/expo-launch-video?style=flat-square&color=1F6FEB&label=downloads" alt="monthly downloads"/> |
+| [**onepeek**](https://github.com/Rudrasamadhiya/onepeek) · CLI · app sharing | The one that ships the finished app: turn any React Native or Expo app into **one HTML file** anyone can tap through — your real screens, animations and data, in any browser, no APK, TestFlight or Expo Go. `npx onepeek` · [live demo](https://rudrasamadhiya.github.io/onepeek/demo/instant-kirana-map.html) · [docs](https://rudrasamadhiya.github.io/onepeek/) | <a href="https://www.npmjs.com/package/onepeek"><img src="https://img.shields.io/npm/v/onepeek?style=flat-square&color=1F6FEB&label=npm" alt="npm version"/></a> <img src="https://img.shields.io/npm/dm/onepeek?style=flat-square&color=1F6FEB&label=downloads" alt="monthly downloads"/> |
 
 <sub>→ [expo agent kit docs](https://rudrasamadhiya.github.io/expo-agent-kit/)</sub>
-
-**One more npm tool, a different problem** — [**onepeek**](https://github.com/Rudrasamadhiya/onepeek) turns any React Native or Expo app into **one HTML file** you can text to anyone: your real screens, your real animations and your real data, tappable in any browser on a phone or a laptop — no APK, no TestFlight, no Expo Go, no install. Just `npx onepeek`.
-
-<a href="https://www.npmjs.com/package/onepeek"><img src="https://img.shields.io/npm/v/onepeek?style=flat-square&color=1F6FEB&label=npm" alt="npm version"/></a> <img src="https://img.shields.io/npm/dm/onepeek?style=flat-square&color=1F6FEB&label=downloads" alt="monthly downloads"/> · [live demo](https://rudrasamadhiya.github.io/onepeek/demo/instant-kirana-map.html) · [site](https://rudrasamadhiya.github.io/onepeek/) · [1-min video](https://rudrasamadhiya.github.io/onepeek/video/)
 
 <br/>
 
